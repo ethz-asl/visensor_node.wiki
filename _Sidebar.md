@@ -17,7 +17,7 @@ Standalone Driver
 ---
 [Compiling the VI Sensor Driver Standalone (Without ROS)](Compiling-the-VI-Sensor-Driver-Standalone)<br>
 [Setting Sensor Parameters](Setting-Sensor-Parameters)<br>
-[Tutorial: Hello World Example](Tutorial-Reading-VI-Data)<br>
+[Tutorial: Reading VI Data](Tutorial-Reading-VI-Data)<br>
 [Tutorial: Dense Reconstruction](Tutorial-Dense-Reconstruction)<br>
 
 Visual Odometry Frameworks
