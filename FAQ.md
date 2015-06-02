@@ -1,1 +1,1 @@
-empty
+- the disparity output is very noisy
