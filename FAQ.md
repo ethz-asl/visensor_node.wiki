@@ -1,1 +1,1 @@
-- the disparity output is very noisy
+- the disparity output is very noisy?
