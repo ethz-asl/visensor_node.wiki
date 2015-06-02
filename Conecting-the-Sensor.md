@@ -2,4 +2,5 @@ Using the Ethernet cable that came with your sensor, you can connect your VI-sen
 
 When the sensor is powered-up (boot up can take up to 20-30s) and connected directly to your computer, the sensor will act as a dhcp server and you will obtain an IP (most likely 10.0.0.5). In case the sensor is connected to a network with an existing dhcp server, the sensor should automatically disable its dhcp server and obtain an IP from the network.
 
-If you want to run the sensor driver in a virtual machine (this is possible), please refer to the FAQ . 
+If you want to run the sensor driver in a virtual machine (this is possible), please refer to this document: 
+[Virtual Machine](https://github.com/ethz-asl/visensor_node/wiki/VM-Support)
