@@ -23,7 +23,7 @@ Assuming that the sensor is powered and connected, you can run the driver as
 ```shell
 rosrun visensor_node visensor_node
 ```
-If there is an error (most likely failed autodiscovery), please refer to the FAQ.
+If there is an error (most likely failed autodiscovery), please refer to the [FAQ](FAQ).
 
 If the ROS frontend started properly, you can check the image stream using
 ```shell
