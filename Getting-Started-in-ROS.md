@@ -38,7 +38,7 @@ We also provide a launch file for the standard ROS stereo pipeline. You can laun
 ```shell
 roslaunch visensor_node dense.launch
 ```
-If the disparity output is very noisy, please refer to the FAQ.
+If the disparity output is very noisy, please refer to the [FAQ](FAQ).
 
 The VI-sensor comes preconfigured with standard settings, such as automatic gain and exposure control for example. If you want to change these parameters, you can do this using rqt_configure. This tool allows the fine-grained control of the imaging sensors (e.g. gain-, exposure settings etc.) and the IMU.
 
