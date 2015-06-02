@@ -3,4 +3,5 @@ You can use the provided USB 3.0 micro-b cable to power your sensor. Your USB co
 Otherwise, you can connect your sensor to a 12 V power supply using the Molex Micro-Fit 3.0 connector and contacts supplied with the sensor. Please refer to the figure below for polarity information. The input voltage can vary from 10-15V, so connecting the sensor directly to a battery is feasible.
 
 
+
 ![Powering VI-Sensor](https://raw.githubusercontent.com/wiki/omaris/test_wiki/images/vi-sensor-power.png)
