@@ -64,8 +64,8 @@ Where XXX.XXX.XXX.XXX stands for the IP of the sensor
 
 ***
 
-### 
-- 
+### Using visual odometry and the IMU
+- Currently, our customers use KF framework such as msf https://github.com/ethz-asl/ethzasl_msf to fuse the odometry output with the IMU. We are currently working on a tightly coupled visual-inertial odometry solution that we want to make available to our customers.
 ***
 ### 
 - 
