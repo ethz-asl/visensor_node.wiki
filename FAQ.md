@@ -66,10 +66,68 @@ Where XXX.XXX.XXX.XXX stands for the IP of the sensor
 
 ### Using visual odometry and the IMU
 - Currently, our customers use KF framework such as msf https://github.com/ethz-asl/ethzasl_msf to fuse the odometry output with the IMU. We are currently working on a tightly coupled visual-inertial odometry solution that we want to make available to our customers.
+
 ***
-### 
-- 
+
+###  ECCN (US Export Classification Control Number) for the VI Sensor
+
+- There is no ECCN since the sensor system isn't an US export product.
+
 ***
+
+###  ECCN (US Export Classification Control Number) for the VI Sensor
+
+- There is no ECCN since the sensor system isn't an US export product.
+
+***
+
+###  Which version of boost library is needed to compile the interface with ROS?
+
+- The ROS-interface compiles with the standard boost versions of 12.04, 13.04, 13.10 and 14.04.
+
+***
+
+###  How to set a static ip address to the Skybotix Vi-sensor?
+
+- There are two quick possibilities:
+
+You can ssh the sensor (run the visensor node, the IP of the sensor should be displayed):
+
+```
+ssh root@xxx.xxx.xxx.xxx
+```
+
+Make the sensor filesystem writable:
+
+```
+mount -o remount,rw /
+```
+
+Now you can set your static IP like on every Linux-based system by editing /etc/network/interfaces:
+http://www.cyberciti.biz/faq/setting-up-an-network-interfaces-file/
+
+Be careful when doing this: wrong settings in /etc/network/interfaces will lock you out of the sensor, which can only be reverted by using a serial cable.
+
+Finally, disable the sensor network configuration tool by commenting the line in /etc/init.d/visensor-startup.bash as follows:
+
+```
+#/home/root/scripts/ipconf.bash &
+```
+
+The other possibility is to map a static IP to your sensor using its MAC address. This is done in the DHCP settings of your router.
+For getting the MAC address of the sensor you can ssh the sensor and run
+
+```
+ifconfig
+```
+
+
+***
+###  Questions?
+
+- Please contact our support support@skybotix.com 
+
+***
+
 Open Points:
 - the disparity output is very noisy?
-- rosrun visensor_node visensor_node: If there is an error (most likely failed autodiscovery), please refer to the FAQ.
