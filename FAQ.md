@@ -75,12 +75,6 @@ Where XXX.XXX.XXX.XXX stands for the IP of the sensor
 
 ***
 
-###  ECCN (US Export Classification Control Number) for the VI Sensor
-
-- There is no ECCN since the sensor system isn't an US export product.
-
-***
-
 ###  Which version of boost library is needed to compile the interface with ROS?
 
 - The ROS-interface compiles with the standard boost versions of 12.04, 13.04, 13.10 and 14.04.
