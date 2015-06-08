@@ -3,7 +3,7 @@
 Getting Started
 ---
 [Powering the Sensor](Powering-the-Sensor)<br>
-[Connecting the Sensor](Conecting-the-Sensor)<br>
+[Connecting the Sensor](Connecting-the-Sensor)<br>
 [Updating the Sensor Firmware](Updating-the-Sensor-Firmware)<br>
 
 ROS Driver
