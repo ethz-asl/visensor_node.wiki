@@ -1,4 +1,4 @@
-The libvisensor API allows to configure the sensors with direct access to certain configuration registers. The API is based on string value interface. The string selects the parameter, which will be set to the selected value.
+The libvisensor API allows to configure the sensors with direct access to certain configuration registers. The API is based on a string value interface. The string selects the parameter, which will be set to the selected value.
 
 Example call using the `setSensorConfigParam(...)`function:
 
@@ -7,7 +7,7 @@ visensor::ViSensorDriver drv_;
 drv_.setSensorConfigParam(SensorId::CAM0, "coarse_shutter_width", 100);
 ```
 
-The individual sensors are interfaced by their corresponding SensorId struct, as defined in the file `libvisensor/include/visensor/visensor_constants.hpp` and displayed below. Please 
+The individual sensors are interfaced by their corresponding SensorId struct, as defined in the file `libvisensor/include/visensor/visensor_constants.hpp` and displayed below.
 ```c++
 namespace SensorId {
   enum SensorId {
