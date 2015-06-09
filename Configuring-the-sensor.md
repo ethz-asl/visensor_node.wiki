@@ -1,3 +1,5 @@
+## Dynamic Sensor Parameters
+
 The configuration of the VI Sensor ROS interface is done via the dynamic reconfigure interface. You can launch the gui via `rosrun rqt_reconfigure rqt_reconfigure`.
 
 ### Parameter Descriptions
