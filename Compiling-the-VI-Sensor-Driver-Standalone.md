@@ -29,10 +29,10 @@ In this case, you have to ensure that your applications can find the library fil
 
 To see sample (stand-alone) projects, please refer to our [standalone application github repo](https://github.com/skybotix/visensor_sample_applications).
 
-For now, this repo contains two sample standalone applications for the VI-Sensor:
+For now, this repo contains two sample standalone applications for the VI Sensor:
 
-* **vi_sensor_interface**: A very basic interface to the VI-Sensor. Receives images and IMU messages and displays it using openCV. A tutorial discussing the example can be found [here](Tutorial-Reading-VI-Data)
-* **vi_sensor_stereo_block_matcher**: Applies rectification to Vi-Sensor images and subsequently computes the disparity image using standard openCV block matcher. Intrinsic & extrinsic calibration parameters for rectification are downloaded from VI-Sensor. A tutorial discussing the example can be found [here](Tutorial-Dense-Reconstruction)
+* **vi_sensor_interface**: A very basic interface to the VI Sensor. Receives images and IMU messages and displays it using openCV. A tutorial discussing the example can be found [here](Tutorial-Reading-VI-Data)
+* **vi_sensor_stereo_block_matcher**: Applies rectification to VI Sensor images and subsequently computes the disparity image using standard openCV block matcher. Intrinsic & extrinsic calibration parameters for rectification are downloaded from VI Sensor. A tutorial discussing the example can be found [here](Tutorial-Dense-Reconstruction)
 
  # checkout sample applications
 ```
