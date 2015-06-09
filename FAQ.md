@@ -36,30 +36,7 @@ assuming that eth0 is the network interface of your ethernet adapter
 ***
 
 ### Connecting to a specific Sensor IP
-- If you use the ROS visensor_node, use the option to either define the `sensorIp` or `sensorId` parameter as described [here](Configuring-the-Sensor)
-- If you know the IP of the sensor in your network, you can set it manually by changing the following line in the visensor_node repository:
-
-```c++
-try {`
-  `drv_.init();`
-`} catch (visensor::exceptions const &ex) {`
-  `ROS_ERROR("%s", ex.what());`
-  `exit(1);`
-`}
-```
-
-to
-
-```
-try {`
-    `drv_.init("XXX.XXX.XXX.XXX");`
-  `} catch (visensor::exceptions const &ex) {`
-    `ROS_ERROR("%s", ex.what());`
-    `exit(1);`
- `}
-```
-
-Where XXX.XXX.XXX.XXX stands for the IP of the sensor
+- If you use the ROS visensor_node, use the option to either define the `sensorIp` or `sensorId` parameter as described [here](Configuring-the-Sensor).
 
 ***
 
@@ -81,32 +58,7 @@ Where XXX.XXX.XXX.XXX stands for the IP of the sensor
 
 ###  How to set a static ip address to the Skybotix Vi-sensor?
 
-- There are two quick possibilities:
-
-You can ssh the sensor (run the visensor node, the IP of the sensor should be displayed):
-
-```
-ssh root@xxx.xxx.xxx.xxx
-```
-
-Make the sensor filesystem writable:
-
-```
-mount -o remount,rw /
-```
-
-Now you can set your static IP like on every Linux-based system by editing /etc/network/interfaces:
-http://www.cyberciti.biz/faq/setting-up-an-network-interfaces-file/
-
-Be careful when doing this: wrong settings in /etc/network/interfaces will lock you out of the sensor, which can only be reverted by using a serial cable.
-
-Finally, disable the sensor network configuration tool by commenting the line in /etc/init.d/visensor-startup.bash as follows:
-
-```
-#/home/root/scripts/ipconf.bash &
-```
-
-The other possibility is to map a static IP to your sensor using its MAC address. This is done in the DHCP settings of your router.
+Map a static IP to your sensor using its MAC address. This is done in the DHCP settings of your router.
 For getting the MAC address of the sensor you can ssh the sensor and run
 
 ```
