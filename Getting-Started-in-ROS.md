@@ -1,4 +1,4 @@
-You can either create a standalone executable for accessing the VI sensor or you can stream the output to [ROS (Robotic Operating System)](http://www.ros.org/) using the corresponding ROS front-end. For the standalone interface, refer to [this section](Compiling-the-VI-Sensor-Driver-Standalone).
+You can either create a standalone executable for accessing the VI Sensor or you can stream the output to [ROS (Robotic Operating System)](http://www.ros.org/) using the corresponding ROS front-end. For the standalone interface, refer to [this section](Compiling-the-VI-Sensor-Driver-Standalone).
 
 You can download the low-level driver from this [Github repo](https://github.com/ethz-asl/libvisensor) into your catkin workspace (for information on how to set up your catkin workspace, please refer to [this tutorial](http://wiki.ros.org/catkin/Tutorials/create_a_workspace)). Then download the ROS front-end from [here](https://github.com/ethz-asl/visensor_node):
 
@@ -9,7 +9,7 @@ sudo apt-get install libeigen3-dev libboost-dev libopencv-dev
 cd ~/<CATKIN_WS>/src
 #checkout low-level driver
 git clone https://github.com/ethz-asl/libvisensor.git
-#checkout ROS frontend
+#checkout ROS front-end
 git clone https://github.com/ethz-asl/visensor_node.git
 # build visensor low-level driver and ROS front-end
 cd ..
@@ -19,13 +19,13 @@ Start a roscore in a separate terminal:
 ```shell
 roscore
 ```
-Assuming that the sensor is powered and connected, you can run the driver as
+Assuming that the sensor is powered and connected, you can run the driver with
 ```shell
 rosrun visensor_node visensor_node
 ```
 If there is an error (most likely failed autodiscovery), please refer to the [FAQ](FAQ).
 
-If the ROS frontend started properly, you can check the image stream using
+If the ROS front-end started properly, you can check the image stream using
 ```shell
 rosrun image_view image_view image:=/cam0/image_raw
 rosrun image_view image_view image:=/cam1/image_raw
@@ -40,6 +40,6 @@ roslaunch visensor_node dense.launch
 ```
 If the disparity output is very noisy, please refer to the [FAQ](FAQ).
 
-The VI-sensor comes preconfigured with standard settings, such as automatic gain and exposure control for example. If you want to change these parameters, you can do this using rqt_configure. This tool allows the fine-grained control of the imaging sensors (e.g. gain-, exposure settings etc.) and the IMU.
+The VI Sensor comes preconfigured with standard settings, such as automatic gain and exposure control for example. If you want to change these parameters, you can do this using rqt_configure. This tool allows the fine-grained control of the imaging sensors (e.g. gain-, exposure settings etc.).
 
-There is a time-synchronization scheme that estimates the clock offset and skew of the VI sensor time to the host PC time. The message timestamps are based on the VI sensor time which are transformed into host PC time using the corresponding clock offset and skew. As a consequence, communication delay between the host PC and the VI sensor does not affect the message timestamps.
+There is a time-synchronization scheme that estimates the clock offset and skew of the VI Sensor time to the host PC time. The message timestamps are based on the VI Sensor time which are transformed into host PC time using the corresponding clock offset and skew. As a consequence, communication delay between the host PC and the VI Sensor does not affect the message timestamps.
