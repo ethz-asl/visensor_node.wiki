@@ -1,3 +1,9 @@
+## Static Sensor Parameters
+
+Static sensor parameters  can be set with `rosparam set /visensor_node/imuRate 100` with an already running roscore, but before starting the visensor_node. Alternatively, static sensor parameters can be set at startup of the node with `rosrun visensor_node visensor_node _imuRate:=100`.
+
+### Parameter Descriptions
+
 ## Dynamic Sensor Parameters
 
 The configuration of the VI Sensor ROS interface is done via the dynamic reconfigure interface. You can launch the gui via `rosrun rqt_reconfigure rqt_reconfigure`.
