@@ -4,7 +4,7 @@
 ***
 
 ### What Operating Systems are supported by the VI-Sensor?
-- The driver currently officially supports Ubuntu 12.04. 14.04 is currently being tested. We are also using the VI-Sensor on Mac OSX 10.7 machines (both using ROS and stand-alone). However, officially we are only providing support for Ubuntu machines.
+- The driver currently officially supports Ubuntu 12.04 and 14.04. We are also using the VI-Sensor on Mac OSX 10.7 machines (both using ROS and stand-alone). However, officially we are only providing support for Ubuntu machines.
 
 - If you want to use the sensor in Windows, the users are encouraged to use a Virtual Machine. Refer to this section for more details.
 
@@ -12,7 +12,7 @@
 ***
 
 ### Why is my sensor not detected?
-- If you have problems detecting the sensor, connect the sensor directly to your PCs ethernet port and do a power cycle. It is important that your ethernet port is configured to be operated in DHCP mode where you automatically receive an IP. After a few seconds after booting up your sensor, you should get an IP from the sensor, namely 10.0.0.5 . If not, try running: 
+- If you have problems detecting the sensor, connect the sensor directly to your PCs ethernet port and do a power cycle. It is important that your ethernet port is configured to be operated in DHCP mode where you automatically receive an IP. A few seconds after booting up your sensor, you should get an IP from the sensor, namely 10.0.0.5 . If not, try running: 
 
 ```
 sudo dhclient eth0
@@ -69,12 +69,6 @@ Where XXX.XXX.XXX.XXX stands for the IP of the sensor
 
 ***
 
-###  ECCN (US Export Classification Control Number) for the VI Sensor
-
-- There is no ECCN since the sensor system isn't an US export product.
-
-***
-
 ###  Which version of boost library is needed to compile the interface with ROS?
 
 - The ROS-interface compiles with the standard boost versions of 12.04, 13.04, 13.10 and 14.04.
@@ -115,6 +109,11 @@ For getting the MAC address of the sensor you can ssh the sensor and run
 ifconfig
 ```
 
+###  ECCN (US Export Classification Control Number) for the VI Sensor
+
+- There is no ECCN since the sensor system isn't an US export product.
+
+***
 
 ***
 ###  Questions?
