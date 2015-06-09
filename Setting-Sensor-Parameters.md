@@ -38,24 +38,24 @@ namespace SensorId {
 }
 ```
 
-A sample program that interfaces the VI-Sensor and sets a camera parameter can be found [here](Tutorial-Reading-VI-Data).
+A sample program that interfaces the VI Sensor and sets a camera parameter can be found [here](Tutorial-Reading-VI-Data).
 ## Cameras
-The Aptina MT9V034 image sensors on the VI-Sensor can be configured with a wide range of parameters. Below the parameters supported by the libvisensor API are shortly described. The corresponding SensorId is `SensorId::CAMx` where x stands for the camera number (for the stereo camera this is 0 and 1).
+The Aptina MT9V034 image sensors on the VI Sensor can be configured with a wide range of parameters. Below the parameters supported by the libvisensor API are shortly described. The corresponding SensorId is `SensorId::CAMx` where x stands for the camera number (for the stereo camera this is 0 and 1).
 Please find more detailed information about the camera parameters in the [MT9V034 datasheet](http://www.aptina.com/assets/downloadDocument.do?id=406). 
 
 ### Parameter Descriptions
 | parameter                | description                                                                      |
 |--------------------------|----------------------------------------------------------------------------------|
-| `aec_enable`               | enables the camera internal auto exposure controller.                             |
+| `aec_enable`               | Enables the camera internal auto exposure controller.                             |
 | `coarse_shutter_width`     | If aec_enable is set to false, the fixed exposure time is set by this parameter. Multiply by `(752+94) * 1.0e3 / 25.0e6` to obtain ms |
 | `min_coarse_shutter_width` | Sets the lower limit for the automatic exposure control range. Multiply by `(752+94) * 1.0e3 / 25.0e6` to obtain ms                    |
 | `max_coarse_shutter_width` | Sets the upper limit for the automatic exposure control range. Multiply by `(752+94) * 1.0e3 / 25.0e6` to obtain ms                    |
 | `aec_low_pass_filter`      | The number of frames the camera should use to calculate the auto exposure.       |
-| `agc_enable`               | enables the camera internal automatic analog gain controller.                     |
-| `global_analog_gain`       | if agc_enable is set to false this parameters set the analog gain.               |
+| `agc_enable`               | Enables the camera internal automatic analog gain controller.                     |
+| `global_analog_gain`       | If agc_enable is set to false this parameters set the analog gain.               |
 | `max_analog_gain`          | Sets the upper limit for the automatic analog gain control range.                |
-| `row_flip`                 | enables vertical mirroring on the camera chip (breaks the factory calibration)   |
-| `column_flip`              | enables horizontal mirroring on the camera chip (breaks the factory calibration) |
+| `row_flip`                 | Enables vertical mirroring on the camera chip (breaks the factory calibration)   |
+| `column_flip`              | Enables horizontal mirroring on the camera chip (breaks the factory calibration) |
 
 ### Parameter Ranges and Types
 | parameter                | type | default | min | max   |
@@ -73,17 +73,17 @@ Please find more detailed information about the camera parameters in the [MT9V03
 
 Please note that a coarse shutter width of 950 (around 35 ms) is the maximal value that no frame drops occur at 20 Hz image rate. This is due to the fact that the image takes around 14 ms to be transmitted over LVDS to the FPGA and the imager cannot collect a new image while the transmission is still in place when in external trigger mode.
 ## Triggers
-The VI-Sensor provides a set of trigger/interrupt to interface external sensors. This enables us to tightly timesynchronize the VI-Sensor to external sensors such as Hokuyo 30LX or a GPS device (which both have a trigger output). Similarly, we can trigger measurements in other sensors via this line. The trigger functionality is not available in the standard configuration. If you are interested in using this feature, please contact us at info@skybotix.com for more information.
+The VI Sensor provides a set of trigger/interrupt to interface external sensors. This enables us to tightly timesynchronize the VI Sensor to external sensors such as Hokuyo 30LX or a GPS device (which both have a trigger output). Similarly, we can trigger measurements in other sensors via this line. The trigger functionality is not available in the standard configuration. If you are interested in using this feature, please contact us at info@skybotix.com for more information.
 
 There are three pins, which can be used as trigger in- or output. All three triggers are handled with one sensor ID. Therefore the parameter strings contains the pin number (expressed as #) to select the desired pin. The corresponding SensorId is `SensorId::EXTERNAL_TRIGGER0`.
 
 ### Parameter Descriptions
 | parameter                | description                                                                      |
 |--------------------------|----------------------------------------------------------------------------------|
-|`enable_trigger_#`	| enables the trigger with ID # |
-|`trigger_#_direction`	|if set the trigger is used as input. (generates timestamps for each rising signal)|
-|`trigger_#_rate`	|if set as output, this defines the frequency the trigger pin is sending a pulse.|
-|`trigger_#_offset`	|set the trigger clock offset in FPGA clock cycles. (100000/s) allows a phase shift between other sensors.|
+|`enable_trigger_#`	|Enables the trigger with ID # |
+|`trigger_#_direction`	|If set the trigger is used as input. (generates timestamps for each rising signal)|
+|`trigger_#_rate`	|If set as output, this defines the frequency the trigger pin is sending a pulse.|
+|`trigger_#_offset`	|Set the trigger clock offset in FPGA clock cycles. (100000/s) allows a phase shift between other sensors.|
 
 
 ### Parameter Ranges and Types
@@ -96,7 +96,7 @@ There are three pins, which can be used as trigger in- or output. All three trig
 ## LED flashers
 The LED flasher functionality is not available in the standard configuration. If you are interested in using this feature, please contact us at info@skybotix.com for more information.
 
-One pin can be used as LED control output. It is designed to synchronize the LED strobes with the cameras to reduce power consumption and heat dissipation problems. The LED power can be controlled by setting the PWM duty cycle. And if needed it can also be configured to run continuously and the VI-Sensor will only generate a configurable PWM signal without breaks between camera exposure. 
+One pin can be used as LED control output. It is designed to synchronize the LED strobes with the cameras to reduce power consumption and heat dissipation problems. The LED power can be controlled by setting the PWM duty cycle. And if needed it can also be configured to run continuously and the VI Sensor will only generate a configurable PWM signal without breaks between camera exposure. 
 
 ### Parameter Descriptions
 | parameter                | description                                                                      |
