@@ -21,7 +21,7 @@ The configuration of the VI Sensor ROS interface is done via the dynamic reconfi
 | `cam_agc_enable`         | Enables the camera internal automatic analog gain controller.    | 1 | 0 | 1 |
 | `cam_max_analog_gain`    | Sets the upper limit for the automatic analog gain control range.| 64 | 16 | 64 |
 | `cam_global_analog_gain` | If agc_enable is set to false this parameters sets the analog gain.  | 16 | 16 | 64 |
-| `cam_global_analog_gain_attenuation`   | Sets physical gain to 0.75.              | 0 | 0 | 1 |
+| `cam_global_``analog_gain_attenuation`   | Sets physical gain to 0.75.              | 0 | 0 | 1 |
 | `cam_aec_enable`         | Enables the camera internal auto exposure controller.  | 1 | 0 | 1 |
 | `cam_min_coarse_shutter_width` | Sets the lower limit for the automatic exposure control range. Multiply by `(752+94) * 1.0e3 / 25.0e6` to obtain ms | 2  | 2 | 32765 |
 | `cam_max_coarse_shutter_width` | Sets the upper limit for the automatic exposure control range. Multiply by `(752+94) * 1.0e3 / 25.0e6` to obtain ms | 100 | 2 | 32765 |
