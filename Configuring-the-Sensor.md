@@ -1,14 +1,14 @@
 ## Static Sensor Parameters
 
-Static sensor parameters  can be set with `rosparam set /visensor_node/imuRate 100` with an already running roscore, but before starting the visensor_node. Alternatively, static sensor parameters can be set at startup of the ROS node with `rosrun visensor_node visensor_node _imuRate:=100`.
+Static sensor parameters can be set with `rosparam set /visensor_node/imuRate 100` with an already running roscore, but before starting the visensor_node. Alternatively, static sensor parameters can be set at startup of the ROS node with `rosrun visensor_node visensor_node _imuRate:=100`. Setting these static parameters is optional. However the VI Sensor has to be selected by defining the sensorIp or sensorId parameter if more than one VI Sensor is in the same network.
 
 ### Parameter Descriptions
-| parameter        | description            |
-|------------------|------------------------|
-| `imuRate`        | Sets the IMU measurement rate in Hz.                      |
-| `camRate`        | Sets the camera frame rate in Hz.                       |
+| parameter        | description            | default  | min | max |
+|------------------|------------------------|----------|-----|-----|
+| `imuRate`        | Sets the IMU measurement rate in Hz.                  | 100 | 1 | 800 |
+| `camRate`        | Sets the camera frame rate in Hz.                     |  20 | 1 | 30  |
 | `sensorIp`       | If you have multiple VI Sensors with fixed IPs in your network, this defines the VI Sensor with which the ROS node connects.                       |
-| `sensorId`       | This defines the VI Sensor with which the ROS node connects.                       |
+| `sensorId`       | This defines the VI Sensor with which the ROS node connects. | - | | |
 
 
 ## Dynamic Sensor Parameters
