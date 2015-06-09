@@ -16,8 +16,8 @@ Static sensor parameters can be set with `rosparam set /visensor_node/imuRate 10
 The configuration of the VI Sensor ROS interface is done via the dynamic reconfigure interface. You can launch the gui via `rosrun rqt_reconfigure rqt_reconfigure`.
 
 ### Parameter Descriptions
-| parameter                | description                                           | default | min | max |
-|--------------------------|-------------------------------------------------------|---------|-----|-----|
+| parameter       | description                                           | default | min | max |
+|-----------------|-------------------------------------------------------|---------|-----|-----|
 | `cam_agc_enable`         | Enables the camera internal automatic analog gain controller.    | 1 | 0 | 1 |
 | `cam_max_analog_gain`    | Sets the upper limit for the automatic analog gain control range.| 64 | 16 | 64 |
 | `cam_global_analog_gain` | If agc_enable is set to false this parameters sets the analog gain.  | 16 | 16 | 64 |
