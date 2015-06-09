@@ -6,8 +6,8 @@ This WIKI describes the ROS interface to the [Visual-Inertial (VI-) Sensor](http
 
 
 ##License (BSD)
-Copyright © 2014, Skybotix AG, Switzerland<br>
-Copyright © 2014, Autonomous Systems Lab, ETH Zurich, Switzerland<br>
+Copyright © 2015, Skybotix AG, Switzerland<br>
+Copyright © 2015, Autonomous Systems Lab, ETH Zurich, Switzerland<br>
 All rights reserved.<br>
 
 Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
