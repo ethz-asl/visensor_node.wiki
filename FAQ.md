@@ -9,6 +9,7 @@
 - If you want to use the sensor in Windows, the users are encouraged to use a Virtual Machine. Refer to this section for more details.
 
 - It is noted that the host driver is open source and it should be fairly easy to compile the driver on Windows systems as it only uses a set of standard libraries such as boost.
+
 ***
 
 ### Why is my sensor not detected?
@@ -20,6 +21,7 @@ sudo dhclient eth0
 assuming that eth0 is the network interface of your ethernet adapter
 
 - If you still do not get an IP, please contact our support support@skybotix.com
+
 ***
 
 ### Firmware version not compatible
@@ -29,7 +31,8 @@ assuming that eth0 is the network interface of your ethernet adapter
 
    2. Pull the newest version of libvisensor: https://github.com/ethz-asl/libvisensor
 
-   3. Pull and build the newest version of the visensor_node: https://github.com/ethz-asl/visensor_node 
+   3. Pull and build the newest version of the visensor_node: https://github.com/ethz-asl/visensor_node
+
 ***
 
 ### Connecting to a specific IP
@@ -109,13 +112,8 @@ For getting the MAC address of the sensor you can ssh the sensor and run
 ifconfig
 ```
 
-###  ECCN (US Export Classification Control Number) for the VI Sensor
-
-- There is no ECCN since the sensor system isn't an US export product.
-
 ***
 
-***
 ###  Questions?
 
 - Please contact our support support@skybotix.com 
