@@ -4,8 +4,8 @@ The visensor node publishes a variety of messages. There is a time-synchronizati
 
 | topic                    | message type                         |  description                                                                     |
 |--------------------------|--------------------------------------|----------------------------------------------------------------------------------|
-| /camX/image_raw          | sensor_msgs::Image                     | raw image of camera X                                                            |
-| /camX/calibration        | visensor_msgs::visensor_calibration  | intrinsic calibration of camera X & extrinsic calibration to IMU.                 |
+| /camX/image_raw          | sensor_msgs::Image                     | Raw image of camera X                                                            |
+| /camX/calibration        | visensor_msgs::visensor_calibration  | Intrinsic calibration of camera X & extrinsic calibration to IMU.                 |
 | /camX/camera_info        | sensor_msgs::CameraInfo              | ROS-conformant camera info message used in image proc stack of ROS               |
 | /imu0                    | sensor_msgs::Imu                     | Standard ROS IMU message containing gyroscope and accelerometer measurements.    |
 | /custimu0                | visensor_msgs::visensor_imu          | Custom IMU message including gyro & accelerometer measurements as well as pressure, temperature and magnetometer measurements |
@@ -17,7 +17,7 @@ The visensor node publishes a variety of messages. There is a time-synchronizati
 
 | service topic           | message type                         | description      |
 |-------------------------|--------------------------------------|------------------|
-| /get_camera_calibration | visensor_msgs::visensor_calibration[]  | intrinsic calibration of all cameras & extrinsic calibration to IMU. |
+| /get_camera_calibration | visensor_msgs::visensor_calibration[]  | Intrinsic calibration of all cameras & extrinsic calibration to IMU. |
 
 
 ## Custom VI-Sensor messages
