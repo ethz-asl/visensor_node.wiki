@@ -35,7 +35,8 @@ assuming that eth0 is the network interface of your ethernet adapter
 
 ***
 
-### Connecting to a specific IP
+### Connecting to a specific Sensor IP
+- If you use the ROS visensor_node, use the option to either define the `sensorIp` or `sensorId` parameter as described [here](Configuring-the-Sensor)
 - If you know the IP of the sensor in your network, you can set it manually by changing the following line in the visensor_node repository:
 
 ```c++
