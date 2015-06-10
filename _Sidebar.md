@@ -31,5 +31,4 @@ Sensor Calibration
 
 Misc
 ---
-[Accessing The Sensor Inside a Virtual Machine](VM-Support)<br>
 [FAQ](FAQ)<br>
