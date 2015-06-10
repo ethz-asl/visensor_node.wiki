@@ -1,4 +1,4 @@
-### Why is my VI Sensor not detected?
+### VI Sensor is not detected
 - If you have problems detecting the sensor, connect the sensor directly to your PCs ethernet port and do a power cycle. It is important that your ethernet port is configured to be operated in DHCP mode where you automatically receive an IP. A few seconds after booting up your sensor, you should get an IP from the sensor, namely 10.0.0.5 . If not, try running: 
 
 ```shell
@@ -22,7 +22,7 @@ Please make sure that you've successfully...
 
 ***
 
-###  How to set a static ip address to the Skybotix Vi-sensor?
+###  How to set a static ip address to the Skybotix Vi-sensor
 Map a static IP to your sensor using its MAC address. This is done in the DHCP settings of your router.
 For getting the MAC address of the sensor you can ssh to the sensor and run `ifconfig`.
 
