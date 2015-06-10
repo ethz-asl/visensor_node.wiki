@@ -1,3 +1,5 @@
+## Installation
+
 You can create your own applications without ROS by linking it to the low-level sensor driver library. Check out the sensor library
 
 ```
@@ -26,6 +28,8 @@ cmake ..
 make
 ```
 In this case, you have to ensure that your applications can find the library files and headers.
+
+## Sample Applications
 
 To see sample (stand-alone) projects, please refer to our [standalone application github repo](https://github.com/skybotix/visensor_sample_applications).
 

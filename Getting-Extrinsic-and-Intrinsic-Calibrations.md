@@ -103,10 +103,10 @@ void CalibrationHandler::calibrationCallback(const unsigned int camera_index, co
                 msg->T_CI.position.z));
 
 
-    //Send out the corresponding tf Transform.                    
+    //Send out the corresponding tf Transform.
     std::stringstream cam_frame_id;
     cam_frame_id << std::string("/cam") << camera_index;
-    tf::TransformBroadcaster br;        
+    tf::TransformBroadcaster br;
     br.sendTransform( tf::StampedTransform( T_CI, ros::Time::now(), "/imu0", cam_frame_id.toString()));
     
     //Printing out camera intrinsics
