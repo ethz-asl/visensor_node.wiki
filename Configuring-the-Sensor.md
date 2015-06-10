@@ -2,8 +2,14 @@
 
 Static sensor parameters have to be set with a running roscore, but before the visensor_node is started. Thus, to reset these parameters, the roscore has to be restarted. Static sensor parameters can be set one of the following two ways:
 
-- using the `rosparam set` commandline interface, e.g. `rosparam set /visensor_node/imuRate 100`.
-- at startup of the ROS node with `rosrun visensor_node visensor_node _imuRate:=100`.
+- using the `rosparam set` commandline interface, e.g.
+```shell
+rosparam set /visensor_node/imuRate 100
+```
+- at startup of the ROS node with
+```shell
+rosrun visensor_node visensor_node _imuRate:=100
+```
 
 Setting these static parameters is optional. However the VI Sensor has to be selected by defining the sensorIp or sensorId parameter if more than one VI Sensor is in the same network.
 
