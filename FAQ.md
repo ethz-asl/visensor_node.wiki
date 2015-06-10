@@ -5,7 +5,7 @@
 sudo dhclient eth0
 ```
 
-assuming that eth0 is the network interface of your ethernet adapter
+assuming that eth0 is the network interface of your ethernet adapter.
 
 - If you still do not get an IP, please contact our support support@skybotix.com
 
