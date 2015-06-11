@@ -7,6 +7,15 @@ sudo dhclient eth0
 
 assuming that eth0 is the network interface of your ethernet adapter.
 
+- If, when you connect directly to the sensor, your PC gets an IP (10.0.0.5), you can ping the sensor (10.0.0.1), but autodiscovery can not find the sensor, try the following steps: ssh on the sensor, remount the sensor filesystem as writeable, remove the fpga/FPGA_BITSTREAM_BROKEN file and reboot the sensor.
+```shell
+ssh root@10.0.0.1
+mount -o remount,rw /
+rm fpga/FPGA_BITSTREAM_BROKEN
+reboot && exit
+```
+This can happen due to unstable power at boot-up, which can get the embedded software locked. The symptom would be that your FPGA LEDs continue to blink alternating while booting instead of having only one blinking LED when the sensor is ready.
+
 - If you still do not get an IP, please contact our support support@skybotix.com
 
 ***
@@ -22,13 +31,13 @@ Please make sure that you've successfully...
 
 ***
 
-###  How to set a static ip address to the Skybotix Vi-sensor
+###  How to set a static IP address to the Skybotix VI Sensor
 Map a static IP to your sensor using its MAC address. This is done in the DHCP settings of your router.
 For getting the MAC address of the sensor you can ssh to the sensor and run `ifconfig`.
 
 ***
 
-### Connecting to a specific Sensor IP
+### Connecting to a specific sensor IP
 If you use the ROS visensor_node, use the option to either define the `sensorIp` or `sensorId` parameter as described [here](Configuring-the-Sensor).
 
 ***
@@ -42,6 +51,7 @@ ssh root@10.0.0.1
 
 No password is required. Be aware that due to tampering with the sensor over ssh the sensor might become unusable. Thus it is advised that only experienced users use the sensor in this way. Skybotix explicitly takes no responsibility for any problems related to manipulating the sensor over ssh.
 
+***
 
 ### Orientation from imu0 message
 The ADIS IMU provides angular rates, accelerations, magnetic field and pressure. However, there is no attitude estimator included. We are currently working on a complementary filter that will fuse the inertial data in order to obtain an attitude estimate. 
@@ -57,6 +67,8 @@ Currently, our customers use KF frameworks such as msf https://github.com/ethz-a
 Two issues can lead to very noisy disparity output of the standard ROS stereo pipeline as described [here](Getting-Started-in-ROS).
 - The visensor_calibration_flasher from the visensor_tools overwrites the onboard factory calibration. Contact support@skybotix.com to get the original calibration file and revert the factory calibration.
 - Recalibration of the sensor is required if the positioning of the Lenses, the imager chips or the IMU has changed (e.g. due to hard impacts). Have a look at the [Sensor Calibration](Sensor-Calibration) section for more information on sensor recalibration.
+
+***
 
 ## Further Questions?
 
