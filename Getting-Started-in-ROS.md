@@ -39,10 +39,16 @@ The IMU stream is at the topic /imu0
 ```shell
 rostopic echo /imu0
 ```
+
+### ROS stereo pipeline
+
 We also provide a launch file for the standard ROS stereo pipeline. You can launch the ROS block-matcher using
 ```shell
+roscore
 roslaunch visensor_node dense.launch
 ```
+The `dense.launch` roslaunch file starts the visensor_node by itself, so you don't need to start the visensor_node separately.
+
 If the disparity output is very noisy, please refer to the [FAQ](FAQ).
 
 ## Sensor Settings
