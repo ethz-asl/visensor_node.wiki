@@ -4,6 +4,8 @@ Using the Ethernet cable that came with your sensor, you can connect your VI Sen
 
 When the sensor is powered-up (boot up can take up to 20-30s) and connected directly to your computer, the sensor will act as a DHCP server and you will obtain an IP (most likely 10.0.0.5). In case the sensor is connected to a network with an existing DHCP server, the sensor should automatically disable its own DHCP server and obtain an IP from the network.
 
+It is possible to change the _own IP_ of the VI-Sensor by logging into the server (`ssh root@10.0.0.1`), remounting the `rootfs` as read/write (`mount -o remount,rw /`) and changing the `OWN_IP` variable in `/home/root/scripts/ipconf.bash`. 
+
 ## Powering the Sensor
 
 ### USB3
